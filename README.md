@@ -145,3 +145,7 @@ Hiçbir kaynaktan kod veya görsel kopyalanmamıştır.
   (elle değiştirilebilir).
 - Güçlendirmeler skoru kolaylaştırabilir; tablo bunları ayrıca belirtmez.
 - Pencere boyutu sabittir; tam ekran modu yoktur.
+
+---
+
+**Ders:** YMH 219 – Nesne Tabanlı Programlama  ·  **Öğrenci:** Enes ALADAĞ  ·  **Öğrenci No:** 250541128
